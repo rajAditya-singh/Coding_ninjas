@@ -1,20 +1,18 @@
-package JAVA.Lecture_4_Patterns;
+package JAVA.Lecture_7_Pattern_2.Pattern_Questions;
 
 import java.util.Scanner;
 
-public class OtherPatterns {
+public class Question2 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        for (int i = 1; i <= n; i++) {
-            int p = i;
-            for (int j = 1; j <= i; j++) {
-                System.out.print(p);
-                p++;
+
+        for(int i = 0; i<=n; i++){
+            for(int j = n-i; j<=i+1; j++){
+                System.out.print((char)('A'+(i-1)));
             }
             System.out.println();
         }
-
         sc.close();
     }
 }

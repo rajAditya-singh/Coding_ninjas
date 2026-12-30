@@ -1,4 +1,4 @@
-package JAVA.Lecture_4_Patterns;
+package JAVA.Lecture_6_Patterns;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package JAVA.Lecture_4_Loops.Questions;
+package JAVA.Lecture_5_Loops.Questions;
 
 import java.util.Scanner;
 

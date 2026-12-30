@@ -1,4 +1,4 @@
-package JAVA.Lecture_4_Loops;
+package JAVA.Lecture_5_Loops;
 
 public class Fibonacci {
     public static void main(String[] args) {
