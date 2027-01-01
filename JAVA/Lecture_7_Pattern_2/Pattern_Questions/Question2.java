@@ -7,9 +7,9 @@ public class Question2 {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
 
-        for(int i = 0; i<=n; i++){
-            for(int j = n-i; j<=i+1; j++){
-                System.out.print((char)('A'+(i-1)));
+        for(int i = 0; i<n; i++){
+            for(int j = n-i; j<=n; j++){
+                System.out.print((char)('A'+(j-1)));
             }
             System.out.println();
         }
