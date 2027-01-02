@@ -23,10 +23,13 @@ public class Hourglass {
             for(int space2=1; space2<=n-x-1;space2++){
                 System.out.print(" ");
             }
-            for(int y=1;y<=n){}
+            for(int y=n+x-2;y<=n; y++){
+                System.out.print(y);
+                System.out.print(" ");
+            }
+            System.out.println();
+
         }
-
-
         sc.close();
     }
 }
